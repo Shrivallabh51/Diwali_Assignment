@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+public class SumEvenNum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter value of n: ");
+        int n = sc.nextInt();
+
+        int sum = 0;
+        for (int i = 1; i <= n; i++) {
+            sum += 2 * i; // even numbers are 2, 4, 6, ...
+        }
+
+        System.out.println("Sum of first " + n + " even numbers = " + sum);
+        sc.close();
+    }
+}
